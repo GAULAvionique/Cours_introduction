@@ -1,6 +1,6 @@
-<mxfile host="Electron" modified="2025-10-08T22:24:41.287Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/23.1.5 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="VsvcGA2f4Casi10AiBQ5" version="23.1.5" type="device" pages="3">
+<mxfile host="Electron" modified="2025-10-09T03:47:45.534Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/23.1.5 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="2eO80w5lA0lPb1THhiRO" version="23.1.5" type="device" pages="3">
   <diagram id="JuNAPIboaGTu5HBtTwwy" name="Importance des schémas blocs">
-    <mxGraphModel dx="1518" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1674" dy="956" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -115,7 +115,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="R2lEEEUBdFMjLlhIrx00" name="Diagramme entrée sortie">
-    <mxGraphModel dx="2368" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
+    <mxGraphModel dx="2524" dy="956" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -165,7 +165,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Ruep07QgexyrOBV0HfHs" name="Choix des composantes">
-    <mxGraphModel dx="2117" dy="621" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2501" dy="956" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -181,10 +181,10 @@
         <mxCell id="hPGDec7uQUta94hASCai-3" value="Régulation de tension&lt;div&gt;LDO 3v3&lt;/div&gt;&lt;div&gt;296-50411-6-ND&lt;br&gt;&lt;/div&gt;&lt;div&gt;Input 5v5 à 1v45&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=15;" parent="pd1UDYxpOjAVjyCEDL2V-1" vertex="1">
           <mxGeometry x="110" y="360" width="150" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="rbYzVF-EHkV0K5lJETi5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;" edge="1" parent="pd1UDYxpOjAVjyCEDL2V-1" source="pd1UDYxpOjAVjyCEDL2V-3" target="30iccD4Ebgmt1wKUIJqZ-1">
+        <mxCell id="rbYzVF-EHkV0K5lJETi5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;" parent="pd1UDYxpOjAVjyCEDL2V-1" source="pd1UDYxpOjAVjyCEDL2V-3" target="30iccD4Ebgmt1wKUIJqZ-1" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rbYzVF-EHkV0K5lJETi5-7" value="SPI 3v3&amp;nbsp;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;" vertex="1" connectable="0" parent="rbYzVF-EHkV0K5lJETi5-6">
+        <mxCell id="rbYzVF-EHkV0K5lJETi5-7" value="SPI 3v3&amp;nbsp;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;" parent="rbYzVF-EHkV0K5lJETi5-6" vertex="1" connectable="0">
           <mxGeometry x="-0.017" y="-1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -195,13 +195,13 @@
         <mxCell id="pd1UDYxpOjAVjyCEDL2V-5" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;LED rouge THT&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;circuit driver de LED&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=15;" parent="pd1UDYxpOjAVjyCEDL2V-4" vertex="1">
           <mxGeometry x="125" y="210" width="150" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="rbYzVF-EHkV0K5lJETi5-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;" edge="1" parent="pd1UDYxpOjAVjyCEDL2V-4" source="30iccD4Ebgmt1wKUIJqZ-1" target="rbYzVF-EHkV0K5lJETi5-4">
+        <mxCell id="rbYzVF-EHkV0K5lJETi5-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;" parent="pd1UDYxpOjAVjyCEDL2V-4" source="30iccD4Ebgmt1wKUIJqZ-1" target="rbYzVF-EHkV0K5lJETi5-4" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="30iccD4Ebgmt1wKUIJqZ-1" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;Socle à carte SD&lt;/div&gt;&lt;div style=&quot;&quot;&gt;2223-MSD-12-ATR-ND&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=15;" parent="pd1UDYxpOjAVjyCEDL2V-4" vertex="1">
           <mxGeometry x="40" y="80" width="150" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="rbYzVF-EHkV0K5lJETi5-4" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;Carte SD&lt;/div&gt;&lt;div style=&quot;&quot;&gt;5107-IMSDSDA8D2&lt;/div&gt;&lt;div style=&quot;&quot;&gt;A2A1I3A6A0000-ND&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=15;" vertex="1" parent="pd1UDYxpOjAVjyCEDL2V-4">
+        <mxCell id="rbYzVF-EHkV0K5lJETi5-4" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;Carte SD&lt;/div&gt;&lt;div style=&quot;&quot;&gt;5107-IMSDSDA8D2&lt;/div&gt;&lt;div style=&quot;&quot;&gt;A2A1I3A6A0000-ND&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=15;" parent="pd1UDYxpOjAVjyCEDL2V-4" vertex="1">
           <mxGeometry x="210" y="80" width="150" height="80" as="geometry" />
         </mxCell>
         <mxCell id="pd1UDYxpOjAVjyCEDL2V-6" value="Entrées" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=15;strokeWidth=2;" parent="1" vertex="1">
@@ -275,7 +275,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="RAHu81D3rZ4Uua2GieEz-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;strokeWidth=3;strokeColor=#FF0000;" edge="1" parent="1" source="hPGDec7uQUta94hASCai-3" target="30iccD4Ebgmt1wKUIJqZ-1">
+        <mxCell id="RAHu81D3rZ4Uua2GieEz-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;strokeWidth=3;strokeColor=#FF0000;" parent="1" source="hPGDec7uQUta94hASCai-3" target="30iccD4Ebgmt1wKUIJqZ-1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="160" y="640" />
@@ -283,7 +283,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="qDwe1pjT5DO5RVuxzcfR-1" value="3v3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;" vertex="1" connectable="0" parent="RAHu81D3rZ4Uua2GieEz-1">
+        <mxCell id="qDwe1pjT5DO5RVuxzcfR-1" value="3v3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;" parent="RAHu81D3rZ4Uua2GieEz-1" vertex="1" connectable="0">
           <mxGeometry x="0.7517" y="-3" relative="1" as="geometry">
             <mxPoint x="1" as="offset" />
           </mxGeometry>
