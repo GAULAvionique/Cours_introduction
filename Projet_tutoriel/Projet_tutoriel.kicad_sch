@@ -7212,48 +7212,6 @@
 			)
 		)
 	)
-	(sheet
-		(at 124.46 162.56)
-		(size 38.1 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "c667ee75-7788-404c-8baa-0e0d0d045099")
-		(property "Sheetname" "Power"
-			(at 124.46 161.8484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Power.kicad_sch"
-			(at 124.46 166.9546 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Projet_tutoriel"
-				(path "/baf6a9bd-945b-48ed-96ab-4dbc27b3558c"
-					(page "2")
-				)
-			)
-		)
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")
