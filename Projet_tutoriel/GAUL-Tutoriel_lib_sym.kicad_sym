@@ -25,7 +25,7 @@
 				)
 			)
 		)
-		(property "Footprint" "10LGA_2X2X0p75_BOS"
+		(property "Footprint" "GAUL-Tutoriel_lib:BMP390_10LGA_2X2X0p75_BOS"
 			(at 0 0 0)
 			(effects
 				(font
@@ -35,7 +35,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "BMP390"
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/bosch-sensortec/BMP390/16164575?gclsrc=aw.ds&gad_source=1&gad_campaignid=207527465&gbraid=0AAAAADrbLljWY1IJgY5ZZYnWeVNn0w7GN&gclid=CjwKCAjwup3HBhAAEiwA7euZukE9qN7VWhMW0HZJUN5V8-K15YuYx8vijdyThY95YsZti_4CNnty2xoCTxQQAvD_BwE"
 			(at 0 0 0)
 			(effects
 				(font
@@ -45,7 +45,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "baromètre BMP390"
 			(at 0 0 0)
 			(effects
 				(font
@@ -54,12 +54,13 @@
 				(hide yes)
 			)
 		)
-		(property "ki_locked" ""
+		(property "Digikey" "828-BMP390CT-ND"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "ki_keywords" "BMP390"
@@ -339,7 +340,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "MEM2067-02-180-00-A_REVB:GCT_MEM2067-02-180-00-A_REVB"
+		(property "Footprint" "GAUL-Tutoriel_lib:SD_CARD_GCT_MEM2067-02-180-00-A_REVB"
 			(at 0 0 0)
 			(effects
 				(font
@@ -349,7 +350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/gct/MEM2067-02-180-00-A/9859613"
 			(at 0 0 0)
 			(effects
 				(font
@@ -358,7 +359,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Lecteur carte microSD"
 			(at 0 0 0)
 			(effects
 				(font
@@ -374,6 +375,15 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Digikey" "2073-MEM2067-02-180-00-ACT-ND"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -633,7 +643,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "STM32F103CBT6:QFP50P900X900X160-48N"
+		(property "Footprint" "GAUL-Tutoriel_lib:STM32f103CBT6_QFP50P900X900X160-48N"
 			(at 0 0 0)
 			(effects
 				(font
@@ -643,7 +653,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/stmicroelectronics/STM32F103CBT6/1754420?gclsrc=aw.ds&gad_source=1&gad_campaignid=207527465&gbraid=0AAAAADrbLljWY1IJgY5ZZYnWeVNn0w7GN&gclid=CjwKCAjwup3HBhAAEiwA7euZut-zEvOOyUqXtMqVEiSFIj-02OhrrxGU_XyGFsoVycW4SgFW70KUHxoCYaAQAvD_BwE"
 			(at 0 0 0)
 			(effects
 				(font
@@ -652,7 +662,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Microcontrôleur STM32"
 			(at 0 0 0)
 			(effects
 				(font
@@ -688,6 +698,15 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Digikey" "497-6288-ND"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)

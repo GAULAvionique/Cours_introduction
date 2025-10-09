@@ -154,7 +154,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "MEM2067-02-180-00-A_REVB:GCT_MEM2067-02-180-00-A_REVB"
+			(property "Footprint" "GAUL-Tutoriel_lib:SD_CARD_GCT_MEM2067-02-180-00-A_REVB"
 				(at 0 0 0)
 				(effects
 					(font
@@ -164,7 +164,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.digikey.ca/en/products/detail/gct/MEM2067-02-180-00-A/9859613"
 				(at 0 0 0)
 				(effects
 					(font
@@ -173,7 +173,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Lecteur carte microSD"
 				(at 0 0 0)
 				(effects
 					(font
@@ -189,6 +189,15 @@
 						(size 1.27 1.27)
 					)
 					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Digikey" "2073-MEM2067-02-180-00-ACT-ND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 					(hide yes)
 				)
 			)
@@ -1493,6 +1502,126 @@
 		)
 	)
 	(symbol
+		(lib_id "GAUL-Tutoriel_lib_sym:MEM2067-02-180-00-A_REVB")
+		(at 215.9 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20a5978e-94c3-43ff-a7c7-2db6ef364e83")
+		(property "Reference" "J?"
+			(at 232.41 42.5449 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MEM2067-02-180-00-A_REVB"
+			(at 232.41 45.0849 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GAUL-Tutoriel_lib:SD_CARD_GCT_MEM2067-02-180-00-A_REVB"
+			(at 215.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/gct/MEM2067-02-180-00-A/9859613"
+			(at 215.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Lecteur carte microSD"
+			(at 215.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "GCT"
+			(at 215.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Digikey" "2073-MEM2067-02-180-00-ACT-ND"
+			(at 215.9 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "95d04b96-2ed0-499b-b4df-33a784e1ef46")
+		)
+		(pin "6"
+			(uuid "8e0869fa-a37e-4b7a-a6da-6179027de74d")
+		)
+		(pin "1"
+			(uuid "baab6a91-d21c-4490-8b31-ee6919960401")
+		)
+		(pin "11"
+			(uuid "ad55994f-0f80-47a3-8527-0686fc149025")
+		)
+		(pin "5"
+			(uuid "e998d697-0eec-43c0-acad-9b636d5f0dd8")
+		)
+		(pin "9"
+			(uuid "b3a7263c-c9c5-4f08-9bde-5f22eb769e70")
+		)
+		(pin "8"
+			(uuid "67709924-35fa-419d-94e7-6c870a5c7306")
+		)
+		(pin "3"
+			(uuid "852af81f-0532-478e-b9ba-21556148da53")
+		)
+		(pin "10"
+			(uuid "a8d24bb6-1ef9-4f18-a5a4-bc5f00caee2d")
+		)
+		(pin "12"
+			(uuid "a0c6ffad-ed3e-4d66-aa95-563dd4c27570")
+		)
+		(pin "7"
+			(uuid "8248dd51-d1c1-494b-beea-623d812a95d0")
+		)
+		(pin "2"
+			(uuid "141b7417-9809-42b6-a2eb-c30078eb2007")
+		)
+		(instances
+			(project ""
+				(path "/baf6a9bd-945b-48ed-96ab-4dbc27b3558c/7285c8ff-ac32-42ed-83ba-457d67b988d2"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 201.295 29.21 0)
 		(unit 1)
@@ -1800,12 +1929,22 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "8.5V TVS Diode"
 			(at 185.42 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+		(property "Digikey" "F3157CT-ND"
+			(at 185.42 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -1827,117 +1966,6 @@
 			(project "Projet_tutoriel"
 				(path "/baf6a9bd-945b-48ed-96ab-4dbc27b3558c/7285c8ff-ac32-42ed-83ba-457d67b988d2"
 					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "GAUL-Tutoriel_lib_sym:MEM2067-02-180-00-A_REVB")
-		(at 215.9 39.37 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ed9a5476-4d2c-4478-ac04-8e45421433f5")
-		(property "Reference" "J1"
-			(at 232.41 42.5449 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MEM2067-02-180-00-A_REVB"
-			(at 232.41 45.0849 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MEM2067-02-180-00-A_REVB:GCT_MEM2067-02-180-00-A_REVB"
-			(at 215.9 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 215.9 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "GCT"
-			(at 215.9 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "bda15724-16c0-4aa1-9c84-3a681db55c90")
-		)
-		(pin "4"
-			(uuid "69da3511-4f13-4adb-887c-2e7a8dc96315")
-		)
-		(pin "9"
-			(uuid "6654e0e9-22c9-4134-aa70-78320dd4b1c3")
-		)
-		(pin "11"
-			(uuid "82fc5a56-9c66-4fb5-81ab-a95562ee3aa8")
-		)
-		(pin "10"
-			(uuid "6367136d-3514-43cd-b063-b28475433f8b")
-		)
-		(pin "7"
-			(uuid "a54d9c2a-5d30-4335-ac30-57ebd12aaaf4")
-		)
-		(pin "6"
-			(uuid "ea4d31a7-7132-4935-81ef-d8b814e04fd2")
-		)
-		(pin "5"
-			(uuid "dc030411-7592-4af7-b3d4-38f1a4e0cedc")
-		)
-		(pin "1"
-			(uuid "8422c01f-87b8-4187-86f4-f85866d7e22e")
-		)
-		(pin "8"
-			(uuid "0198b8b8-6b13-43a4-b836-241f42bf14cb")
-		)
-		(pin "2"
-			(uuid "901b3a4f-cf83-4810-b4cb-ce75e0ca3a47")
-		)
-		(pin "12"
-			(uuid "16adf546-3092-437e-a1cc-48984ccb9423")
-		)
-		(instances
-			(project ""
-				(path "/baf6a9bd-945b-48ed-96ab-4dbc27b3558c/7285c8ff-ac32-42ed-83ba-457d67b988d2"
-					(reference "J1")
 					(unit 1)
 				)
 			)
