@@ -1737,7 +1737,7 @@
 				)
 			)
 		)
-		(property "Footprint" "XT30PW-M:AMASS_XT30PW-M"
+		(property "Footprint" "GAUL-Tutoriel_lib:AMASS_XT30PW-M"
 			(at 28.194 51.816 0)
 			(effects
 				(font
