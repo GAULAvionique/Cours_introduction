@@ -3003,7 +3003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 49.53 135.89 0)
 			(effects
 				(font

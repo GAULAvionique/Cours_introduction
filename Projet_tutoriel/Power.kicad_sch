@@ -954,6 +954,44 @@
 						(color 255 255 194 1)
 					)
 				)
+				(pin no_connect line
+					(at -10.16 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(hide yes)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -1900,6 +1938,12 @@
 		)
 		(pin "N"
 			(uuid "347cc087-f857-423d-9032-5103c7e3548c")
+		)
+		(pin "S2"
+			(uuid "568bb2a4-49a5-45a0-b367-724d8ce3157f")
+		)
+		(pin "S1"
+			(uuid "478c67d9-d202-42b1-a892-63e3e4566dd3")
 		)
 		(instances
 			(project ""
